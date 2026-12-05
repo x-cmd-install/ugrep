@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,343 · **Forks**: 148 · **Open issues**: 435 · **Contributors**: 49
+- **Stars**: 3,346 · **Forks**: 149 · **Open issues**: 436 · **Contributors**: 49
 
 ## Totals (cumulative)
 
-- **Releases**: 157 · **Merged PRs**: 86 · **Open PRs**: 2 · **Closed issues**: 423 · **Open issues**: 12 · **Commits**: 999
+- **Releases**: 157 · **Merged PRs**: 86 · **Open PRs**: 3 · **Closed issues**: 423 · **Open issues**: 13 · **Commits**: 999
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 4 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 2 | 0 | 5 | 0 |
-| 90d | 2026-09-05 | 1 | 1 | 2 | 2 | 5 | 9 |
-| last180d | 2026-06-07 | 3 | 8 | 2 | 10 | 6 | 22 |
-| 360d | 2025-12-09 | 8 | 13 | 2 | 22 | 10 | 71 |
-| last720d | 2024-12-14 | 19 | 21 | 2 | 72 | 11 | 141 |
+| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 5 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 3 | 0 | 6 | 0 |
+| 90d | 2026-09-06 | 1 | 1 | 3 | 2 | 6 | 9 |
+| last180d | 2026-06-08 | 3 | 8 | 3 | 10 | 7 | 22 |
+| 360d | 2025-12-10 | 8 | 13 | 3 | 22 | 11 | 71 |
+| last720d | 2024-12-15 | 19 | 21 | 3 | 72 | 12 | 141 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for ugrep lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:23:31Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:15:51Z._
