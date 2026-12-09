@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 2 | 0 | 4 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 3 | 0 | 6 | 0 |
-| 90d | 2026-09-09 | 1 | 1 | 3 | 2 | 6 | 9 |
-| last180d | 2026-06-11 | 3 | 8 | 3 | 10 | 7 | 22 |
-| 360d | 2025-12-13 | 8 | 13 | 3 | 22 | 11 | 70 |
-| last720d | 2024-12-18 | 19 | 21 | 3 | 71 | 12 | 141 |
+| 30d | 2026-11-09 | 0 | 0 | 2 | 0 | 4 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 3 | 0 | 6 | 0 |
+| 90d | 2026-09-10 | 1 | 1 | 3 | 2 | 6 | 9 |
+| last180d | 2026-06-12 | 3 | 8 | 3 | 10 | 7 | 22 |
+| 360d | 2025-12-14 | 8 | 13 | 3 | 22 | 11 | 70 |
+| last720d | 2024-12-19 | 19 | 21 | 3 | 71 | 12 | 141 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for ugrep lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:18:46Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:12:25Z._
