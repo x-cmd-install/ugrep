@@ -7,7 +7,7 @@ about:
   latestVersion: "v7.8.5"
   latestRelease: "v7.8.5"
   latestPrerelease: ""
-  collectedAt: 2026-12-18T02:50:16Z
+  collectedAt: 2026-12-18T05:56:41Z
 timeline:
   created: 2019-04-29
   lastCommit: 2026-09-15
@@ -89,7 +89,7 @@ total:
   commit: 999
 ---
 path: /home/runner/.x-repo/github.com/Genivia/ugrep
-collectedAt: 2026-12-18T02:50:28Z
+collectedAt: 2026-12-18T05:56:54Z
 loc:
   Cpp:
     code: 55359
